@@ -6,7 +6,7 @@ sudo apt-get install git
 
 git clone https://github.com/tartempion-sdr/jeu-de-l-oie.git
 
-#install pré-requis 
+# install pré-requis 
 
 pip3 install pygame 
 
